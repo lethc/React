@@ -1,5 +1,7 @@
 # Sistema de Pacientes
 
+> La carpeta `carrito/` contiene un miniproyecto aparte (carrito de compras) que se instala y se inicia por separado. Ver [carrito/README.md](carrito/README.md).
+
 React muestra los pacientes y el backend de Express, dentro de `backend/`, los consulta y guarda en MongoDB.
 
 ## Ejecutar en desarrollo

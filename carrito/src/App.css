@@ -1,0 +1,181 @@
+/* ---------- Página general ---------- */
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  color: #4b4b55;
+  background: #eef0f4;
+}
+
+.pagina {
+  padding: 40px 16px;
+}
+
+/* Recuadro principal con el degradado lila -> verde agua de las capturas */
+.tarjeta {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #e3e2f5 0%, #d9f0ec 100%);
+  box-shadow: 0 8px 24px #0000001a;
+}
+
+/* ---------- Cabecera: título a la izquierda, carrito a la derecha ---------- */
+.cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.cabecera h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #5a5a66;
+}
+
+.boton-carrito {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  font-size: 1.5rem;
+  background: #ffffffaa;
+  border: 1px solid #d6d6e0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Globito con el número de unidades en el carrito */
+.contador {
+  min-width: 24px;
+  height: 24px;
+  padding: 0 4px;
+  border-radius: 12px;
+  font-size: .85rem;
+  line-height: 24px;
+  color: white;
+  background: #6c6c7a;
+}
+
+/* ---------- Catálogo: tres columnas de productos ---------- */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.producto {
+  padding: 20px;
+  border: 1px solid #ffffff99;
+  border-radius: 10px;
+  background: #ffffff55;
+}
+
+.producto h2 {
+  margin: 0 0 8px;
+  font-size: 1.4rem;
+}
+
+.precio {
+  margin: 0 0 16px;
+  color: #77778a;
+}
+
+/* Botones "Agregar al Carrito" en gris lila */
+button {
+  font: inherit;
+}
+
+.agregar {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  background: #9a98b4;
+  cursor: pointer;
+}
+
+.agregar:hover {
+  background: #7f7d9c;
+}
+
+/* Selector de cantidad: [−] 1 [+] */
+.selector-cantidad {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.selector-cantidad button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #c9c8db;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  color: #5a5a66;
+  background: white;
+  cursor: pointer;
+}
+
+/* Cuando el botón está desactivado (en 1 o en 99) se ve más claro */
+.selector-cantidad button:disabled {
+  opacity: .4;
+  cursor: default;
+}
+
+.selector-cantidad span {
+  min-width: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* ---------- Resumen del carrito (tabla) ---------- */
+.resumen {
+  margin-top: 28px;
+  padding: 20px;
+  border-radius: 10px;
+  background: white;
+}
+
+.resumen h2 {
+  margin-top: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #e4e4ec;
+}
+
+th {
+  background: #f1f0fa;
+}
+
+tfoot td {
+  font-weight: bold;
+  border-bottom: none;
+}
+
+.quitar {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  background: #d9534f;
+  cursor: pointer;
+}
+
+.error {
+  padding: 10px;
+  border-radius: 6px;
+  color: #8a1f1f;
+  background: #fbe0e0;
+}
